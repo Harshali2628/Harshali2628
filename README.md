@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋 I'm Harshali Panchal
 
-<!--
-**Harshali2628/Harshali2628** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💻 Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Machine Learning Enthusiast
+
+📊 Data Science Learner
+
+🚀 Building AI-powered Applications
+
+## Tech Stack
+
+- Python
+- SQL
+- Scikit-learn
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Git
+- GitHub
+
+## Featured Projects
+
+⭐ AI Code Review Assistant
+
+⭐ AI Resume Analyzer
+
+⭐ Customer Churn Prediction
+
+
+📫 LinkedIn: https://www.linkedin.com/in/harshali-panchal-771b6324a
