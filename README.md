@@ -99,25 +99,6 @@ AI pipeline using the **Gemini API** for ATS score prediction and skill-gap anal
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshali2628&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshali2628&theme=radical&hide_border=true" alt="GitHub Streak" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshali2628&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshali2628&theme=react-dark&hide_border=true&bg_color=0d1117&color=6a5acd&line=1e90ff&point=ffffff" alt="activity graph"/>
-</p>
-
-> 📌 These update automatically as you push more code — no manual editing needed.
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
