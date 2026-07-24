@@ -36,19 +36,18 @@ Final-year **B.Tech CSE (AI & ML)** student who builds **end-to-end, data-driven
 #### 🤖 AI Code Review Assistant
 `Python` `FastAPI` `Streamlit` `Docker` `Gemini AI` `PyTest` `Pylint` `Bandit` `Radon` `ReportLab`
 Automated Python code review tool combining **Gemini AI** with static analysis (Pylint, Bandit, Radon, PyTest). Built a **FastAPI REST API + Streamlit** frontend, containerized with **Docker**, delivering AI-generated quality/security reports and cutting manual review effort by **30–40%**.
-🔗 [Repository](https://github.com/Harshali2628) · [Live Demo](https://github.com/Harshali2628)
+🔗 [Repository](https://github.com/Harshali2628/AI-Code-Review-Assistant) · [Live Demo](https://ai-code-review-assistant-7dwvew6j4ebfvk8mb6avhb.streamlit.app/)
 
 #### 📉 Customer Churn Prediction
 `Python` `Pandas` `NumPy` `Scikit-learn` `Random Forest` `Streamlit`
 End-to-end churn prediction system — full **EDA, preprocessing, and feature engineering**, followed by a tuned **Random Forest classifier** achieving **87% accuracy**. Deployed as a real-time interactive **Streamlit** app.
-🔗 [Repository](https://github.com/Harshali2628) · [Live Demo](https://github.com/Harshali2628)
+🔗 [Repository](https://github.com/Harshali2628/Customer-Churn-Prediction) · [Live Demo](https://customer-churn-prediction-yhoc8f2nt6aueuz9phpm64.streamlit.app/)
 
 #### 📄 AI Resume Analyzer
 `Python` `Streamlit` `Gemini AI` `Plotly` `ReportLab`
 AI pipeline using the **Gemini API** for ATS score prediction and skill-gap analysis against job descriptions, with **Plotly** dashboards and **ReportLab**-generated PDF reports, plus AI-generated interview questions.
-🔗 [Repository](https://github.com/Harshali2628) · [Live Demo](https://github.com/Harshali2628)
+🔗 [Repository](https://github.com/Harshali2628/AI-Resume-Analyzer) · [Live Demo](https://ai-resume-analyzer-wrus4aprm3y2lf4kzi5k3t.streamlit.app/)
 
-> 💡 Replace the placeholder repo/demo links above with your actual project URLs.
 
 ---
 
