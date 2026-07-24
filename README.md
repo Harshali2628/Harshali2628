@@ -103,7 +103,7 @@ AI pipeline using the **Gemini API** for ATS score prediction and skill-gap anal
 I'm always up for conversations about Machine Learning, AI product engineering, or Data Science collaboration — feel free to reach out.
 
 <p align="center">
-  <a href="https://linkedin.com/in/harshali-panchal"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/harshali-panchal-771b6324a"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:hpkpanchal2809@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
