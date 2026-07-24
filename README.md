@@ -99,16 +99,6 @@ AI pipeline using the **Gemini API** for ATS score prediction and skill-gap anal
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harshali2628/Harshali2628/output/github-snake-dark.svg" alt="github contribution snake"/>
-</p>
-
-> ⚙️ This needs a one-time GitHub Actions workflow to generate (`Platane/snk`) — see setup note below.
-
----
-
 ## 🌐 Let's Connect
 
 I'm always up for conversations about Machine Learning, AI product engineering, or Data Science collaboration — feel free to reach out.
