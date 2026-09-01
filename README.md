@@ -22,7 +22,7 @@
 
 Final-year **B.Tech CSE (AI & ML)** student who builds **end-to-end, data-driven applications** — not just notebooks. Comfortable across the full pipeline: EDA → model building → API → deployed interface.
 
-- 🎓 B.Tech CSE (AI & ML) @ **VIT Bhopal** — **CGPA: 8.98**
+- 🎓 B.Tech CSE (AI & ML) @ **VIT Bhopal** — **CGPA: 8.95**
 - 🤖 Building real AI systems — LLM-powered apps (Gemini API), ML pipelines, and interactive dashboards
 - 🛠️ Skilled in **Python, EDA, Machine Learning**, with hands-on **FastAPI + Streamlit** deployment experience
 - 📊 Shipped **2+ deployed projects** combining statistical analysis with production-style engineering
